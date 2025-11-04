@@ -1,4 +1,6 @@
-target/
+target/*
+!target/allure-results/
+!target/allure-results/**
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
@@ -8,7 +10,6 @@ target/
 *.iws
 *.iml
 *.ipr
-!target/allure-results/
 
 ### Eclipse ###
 .apt_generated
